@@ -1,0 +1,14 @@
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\bin\Debug\net8.0\ejercicio-integrador.exe
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\bin\Debug\net8.0\ejercicio-integrador.deps.json
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\bin\Debug\net8.0\ejercicio-integrador.runtimeconfig.json
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\bin\Debug\net8.0\ejercicio-integrador.dll
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\bin\Debug\net8.0\ejercicio-integrador.pdb
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\ejercicio-integrador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\ejercicio-integrador.AssemblyInfoInputs.cache
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\ejercicio-integrador.AssemblyInfo.cs
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\ejercicio-integrador.csproj.CoreCompileInputs.cache
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\ejercicio-integrador.dll
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\refint\ejercicio-integrador.dll
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\ejercicio-integrador.pdb
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\ejercicio-integrador.genruntimeconfig.cache
+C:\Users\roman\Documents\TecnicasdeProgramacion\ejercicio-integrador\ejercicio-integrador\obj\Debug\net8.0\ref\ejercicio-integrador.dll
