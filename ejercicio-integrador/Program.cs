@@ -16,11 +16,13 @@
         public void levantarInstancia()
         {
             cambiarEstado(1);
+            Console.WriteLine("Se ha levantado correctamente la instancia");
         }
 
         public void bajarInstancia()
         {
             cambiarEstado(0);
+            Console.WriteLine("Se apago la instancia");
         }
 
 
@@ -70,7 +72,6 @@
             this.datosOrigen = datosOrigen;
             this.datosFin = datosFin;
 
-            Console.WriteLine("Se ha levantado correctamente la instancia");
             Console.WriteLine("Posee acceso a datos de origen almacenados y datos de fin almacenados");
 
         }
@@ -117,7 +118,11 @@
                 new ProcesoDeDatos("datos entrada", "datos salida", "0.0.99", "Ubuntu"),
                 new ProcesoDeDatos("entrada", "salida", "1.4.1", "SmartPos"),
             ];
-            instancias[0].levantarInstancia();
+            foreach(Instancia instancia in instancias) 
+            {
+                instancia.levantarInstancia();
+                instancia.bajarInstancia();
+            }
         }
     }
 }
